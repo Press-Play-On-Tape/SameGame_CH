@@ -1,0 +1,16 @@
+{
+  "id": "samegame",
+  "title": "SAMEGAME",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Clear the board by removing groups of two or more touching blocks of one colour. Every board can be cleared, and a hint shows the way.",
+  "genre": "Puzzle",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Move the cursor; on the title, choose the size, colours and sound"},
+    {"control": "A", "action": "Remove the group under the cursor / choose"},
+    {"control": "B", "action": "Undo (up to 16 moves)"},
+    {"control": "SELECT", "action": "Hint: a group to remove next on a way to clear the board"},
+    {"control": "START", "action": "Pause (hold 3 s: back to the game menu)"}
+  ]
+}
